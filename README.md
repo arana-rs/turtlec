@@ -16,6 +16,11 @@ En Ubuntu puede instalar las dependencias con:
 ```bash
 sudo apt install gcc make libcsfml-dev
 ```
+En Arch Linux con:
+```bash
+sudo pacman -S gcc make
+yay -S csfml-epitech # desde AUR
+```
 
 ## Compilación
 
